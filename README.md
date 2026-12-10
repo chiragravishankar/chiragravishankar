@@ -15,9 +15,9 @@ I work where marketing meets engineering: GTM strategy, product launches, growth
 
 | | |
 |---|---|
-| **7x** | Organic audience growth at Rome Protocol (first marketing hire) |
+| **7x** | Social audience growth at Rome Protocol (first marketing hire) |
 | **3.5M+** | Views on a digital collectibles launch campaign |
-| **600K+** | Community members built at Shardeum across 15+ countries |
+| **600K+** | Social following and community across channels at Shardeum (plus 1M+ users brought through campaigns) |
 | **60+** | Early-stage startup founders advised at Polygon, 6 raised $1M+ |
 | **Millions** | Data points analyzed with SQL and Python |
 
